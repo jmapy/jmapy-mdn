@@ -52,3 +52,15 @@ jmapy-submission``. It needs Python 3.12 or later, and installs as
    usage
    examples
    api
+
+.. toctree::
+   :caption: Other jmapy packages
+
+   jmapy <https://jmapy.github.io/jmapy/>
+   jmapy-mail <https://jmapy.github.io/jmapy-mail/>
+   jmapy-submission <https://jmapy.github.io/jmapy-submission/>
+   jmapy-vacationresponse <https://jmapy.github.io/jmapy-vacationresponse/>
+   jmapy-quota <https://jmapy.github.io/jmapy-quota/>
+   jmapy-contacts <https://jmapy.github.io/jmapy-contacts/>
+   jmapy-sieve <https://jmapy.github.io/jmapy-sieve/>
+   jmapy-stalwart <https://jmapy.github.io/jmapy-stalwart/>
